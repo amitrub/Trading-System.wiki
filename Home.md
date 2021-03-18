@@ -1,1 +1,1 @@
-Welcome to the Trading-System wiki!
+Welcome to the Trading-System wiki! Go to read the user instruction.
